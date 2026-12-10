@@ -1,7 +1,0 @@
-caveman	JuliusBrussee/caveman
-claude-plugins-official	anthropics/claude-plugins-official
-ecc	affaan-m/everything-claude-code
-mattpocock	mattpocock/skills
-n8n-mcp-skills	czlonkowski/n8n-skills
-openai-codex	openai/codex-plugin-cc
-superpowers-marketplace	obra/superpowers-marketplace
